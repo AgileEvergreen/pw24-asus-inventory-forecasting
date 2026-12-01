@@ -60,6 +60,7 @@ def plot_demand_history_and_forecast(info: dict, article_label: str, best_model:
     ax.grid(True, linestyle="--", alpha=0.35)
     ax.legend(loc="best")
     fig.autofmt_xdate()
+    ax.tick_params(axis="x", rotation=25)
     fig.tight_layout()
     return fig
 
@@ -143,6 +144,10 @@ def plot_all_articles_stacked_stocks(summary_df: pd.DataFrame) -> plt.Figure:
     fig.tight_layout()
     return fig
 
+def format_eur(value: float) -> str:
+    """Formatta un importo in stile italiano: es. 12043.48 -> '€ 12.043,48'."""
+    formatted = f"{float(value):,.2f}".replace(",", "X").replace(".", ",").replace("X", ".")
+    return f"€ {formatted}"
 
 def main() -> None:
     st.title("Previsione della Domanda e Pianificazione delle Scorte — ASUS")
@@ -227,7 +232,7 @@ def main() -> None:
     k2.metric("Miglior modello (MAPE)", f"{inv['mape_miglior_modello']:.2f}%", delta=best_model, delta_color="off")
     k3.metric("Scorta totale stimata", f"{inv['scorta_totale']:.1f} pz")
     k4.metric("Punto di riordino (ROP)", f"{inv['punto_di_riordino_rop']:.1f} pz")
-    k5.metric("Costo mantenimento/mese", f"€ {inv['costo_mantenimento_mensile_eur']:.2f}")
+    k5.metric("Costo mantenimento/mese", format_eur(inv["costo_mantenimento_mensile_eur"]))
 
     # Grafico 1: Storico + Previsione
     st.pyplot(plot_demand_history_and_forecast(sku_info, selected_label, best_model), clear_figure=True)
@@ -237,19 +242,25 @@ def main() -> None:
     with col_left:
         metric_choice = st.selectbox("Metrica di errore da confrontare", options=["MAPE", "MAE", "RMSE"], index=0)
         st.pyplot(plot_model_comparison(sku_metrics, metric_col=metric_choice), clear_figure=True)
-        st.dataframe(sku_metrics[["modello", "MAE", "RMSE", "MAPE"]], use_container_width=True, hide_index=True)
+        sku_metrics_display = sku_metrics[["modello", "MAE", "RMSE", "MAPE"]].rename(columns={
+            "modello": "Modello",
+            "MAE": "MAE (pz)",
+            "RMSE": "RMSE (pz)",
+            "MAPE": "MAPE (%)",
+        })
+        st.dataframe(sku_metrics_display, width="stretch", hide_index=True)
 
     with col_right:
         st.markdown("#### Dettaglio 4 tipologie di scorte")
         st.pyplot(plot_stock_breakdown_single(inv, selected_sku), clear_figure=True)
         stock_table = pd.DataFrame([
-            {"Tipologia di scorta": "Scorta ciclica", "Unità (pz)": inv["scorta_ciclica"]},
-            {"Tipologia di scorta": "Scorta di sicurezza", "Unità (pz)": inv["scorta_sicurezza"]},
-            {"Tipologia di scorta": "Scorta anticipata", "Unità (pz)": inv["scorta_anticipata"]},
-            {"Tipologia di scorta": "Scorta pipeline", "Unità (pz)": inv["scorta_pipeline"]},
-            {"Tipologia di scorta": "Totale scorte", "Unità (pz)": inv["scorta_totale"]},
+            {"Tipologia di scorta": "Scorta ciclica", "Valore": f"{inv['scorta_ciclica']:.1f} pz"},
+            {"Tipologia di scorta": "Scorta di sicurezza", "Valore": f"{inv['scorta_sicurezza']:.1f} pz"},
+            {"Tipologia di scorta": "Scorta anticipata", "Valore": f"{inv['scorta_anticipata']:.1f} pz"},
+            {"Tipologia di scorta": "Scorta pipeline", "Valore": f"{inv['scorta_pipeline']:.1f} pz"},
+            {"Tipologia di scorta": "Totale scorte", "Valore": f"{inv['scorta_totale']:.1f} pz"},
         ])
-        st.dataframe(stock_table, use_container_width=True, hide_index=True)
+        st.dataframe(stock_table, width="stretch", hide_index=True)
 
     # Vista comparativa su tutti e 4 gli articoli ASUS
     st.divider()
@@ -268,28 +279,46 @@ def main() -> None:
     summary_df = pd.DataFrame(summary_rows)
 
     st.pyplot(plot_all_articles_stacked_stocks(summary_df), clear_figure=True)
-    st.dataframe(
-        summary_df[[
-            "sku",
-            "nome_articolo",
-            "andamento_domanda",
-            "miglior_modello",
-            "mape_miglior_modello",
-            "scorta_ciclica",
-            "scorta_sicurezza",
-            "scorta_anticipata",
-            "scorta_pipeline",
-            "scorta_totale",
-            "punto_di_riordino_rop",
-            "costo_mantenimento_mensile_eur",
-        ]],
-        use_container_width=True,
-        hide_index=True,
+    display_summary = summary_df[[
+        "sku",
+        "nome_articolo",
+        "andamento_domanda",
+        "miglior_modello",
+        "mape_miglior_modello",
+        "scorta_ciclica",
+        "scorta_sicurezza",
+        "scorta_anticipata",
+        "scorta_pipeline",
+        "scorta_totale",
+        "punto_di_riordino_rop",
+        "costo_mantenimento_mensile_eur",
+    ]].copy()
+
+    display_summary["mape_miglior_modello"] = display_summary["mape_miglior_modello"].apply(
+        lambda v: f"{float(v):.2f}%".replace(".", ",") if pd.notna(v) else "-"
     )
+    display_summary["costo_mantenimento_mensile_eur"] = display_summary["costo_mantenimento_mensile_eur"].apply(format_eur)
+
+    display_summary = display_summary.rename(columns={
+        "sku": "SKU",
+        "nome_articolo": "Articolo",
+        "andamento_domanda": "Andamento",
+        "miglior_modello": "Miglior modello",
+        "mape_miglior_modello": "Errore MAPE (%)",
+        "scorta_ciclica": "Scorta ciclica (pz)",
+        "scorta_sicurezza": "Scorta sicurezza (pz)",
+        "scorta_anticipata": "Scorta anticipata (pz)",
+        "scorta_pipeline": "Scorta pipeline (pz)",
+        "scorta_totale": "Scorta totale (pz)",
+        "punto_di_riordino_rop": "ROP (pz)",
+        "costo_mantenimento_mensile_eur": "Costo mantenimento/mese (€)",
+    })
+
+    st.dataframe(display_summary, width="stretch", hide_index=True)
 
     with st.expander("Visualizza previsioni mensili future per l'articolo selezionato"):
         fut_sku = future_df[future_df["sku"] == selected_sku].reset_index(drop=True)
-        st.dataframe(fut_sku, use_container_width=True, hide_index=True)
+        st.dataframe(fut_sku, width="stretch", hide_index=True)
 
 
 if __name__ == "__main__":
