@@ -1,0 +1,5 @@
+sku,nome_articolo,categoria,andamento_domanda,costo_unitario_eur,tasso_mantenimento,lead_time_settimane,livello_servizio_z,fattore_scorta_anticipata
+ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,145.0,0.18,3.0,1.65,0.05
+ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,430.0,0.2,4.0,1.65,0.1
+ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,890.0,0.24,5.0,1.96,0.25
+ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,780.0,0.28,6.0,1.96,0.15

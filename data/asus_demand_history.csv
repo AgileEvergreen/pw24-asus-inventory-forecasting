@@ -1,0 +1,145 @@
+data,anno,mese,sku,nome_articolo,categoria,andamento_domanda,domanda,costo_unitario_eur,tasso_mantenimento,lead_time_settimane,livello_servizio_z,fattore_scorta_anticipata
+2024-01-01,2024,1,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,429,145.0,0.18,3.0,1.65,0.05
+2024-02-01,2024,2,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,391,145.0,0.18,3.0,1.65,0.05
+2024-03-01,2024,3,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,441,145.0,0.18,3.0,1.65,0.05
+2024-04-01,2024,4,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,446,145.0,0.18,3.0,1.65,0.05
+2024-05-01,2024,5,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,365,145.0,0.18,3.0,1.65,0.05
+2024-06-01,2024,6,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,384,145.0,0.18,3.0,1.65,0.05
+2024-07-01,2024,7,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,424,145.0,0.18,3.0,1.65,0.05
+2024-08-01,2024,8,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,411,145.0,0.18,3.0,1.65,0.05
+2024-09-01,2024,9,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,420,145.0,0.18,3.0,1.65,0.05
+2024-10-01,2024,10,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,396,145.0,0.18,3.0,1.65,0.05
+2024-11-01,2024,11,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,445,145.0,0.18,3.0,1.65,0.05
+2024-12-01,2024,12,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,442,145.0,0.18,3.0,1.65,0.05
+2025-01-01,2025,1,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,422,145.0,0.18,3.0,1.65,0.05
+2025-02-01,2025,2,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,452,145.0,0.18,3.0,1.65,0.05
+2025-03-01,2025,3,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,433,145.0,0.18,3.0,1.65,0.05
+2025-04-01,2025,4,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,396,145.0,0.18,3.0,1.65,0.05
+2025-05-01,2025,5,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,430,145.0,0.18,3.0,1.65,0.05
+2025-06-01,2025,6,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,393,145.0,0.18,3.0,1.65,0.05
+2025-07-01,2025,7,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,445,145.0,0.18,3.0,1.65,0.05
+2025-08-01,2025,8,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,419,145.0,0.18,3.0,1.65,0.05
+2025-09-01,2025,9,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,415,145.0,0.18,3.0,1.65,0.05
+2025-10-01,2025,10,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,401,145.0,0.18,3.0,1.65,0.05
+2025-11-01,2025,11,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,454,145.0,0.18,3.0,1.65,0.05
+2025-12-01,2025,12,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,416,145.0,0.18,3.0,1.65,0.05
+2026-01-01,2026,1,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,408,145.0,0.18,3.0,1.65,0.05
+2026-02-01,2026,2,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,410,145.0,0.18,3.0,1.65,0.05
+2026-03-01,2026,3,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,435,145.0,0.18,3.0,1.65,0.05
+2026-04-01,2026,4,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,430,145.0,0.18,3.0,1.65,0.05
+2026-05-01,2026,5,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,432,145.0,0.18,3.0,1.65,0.05
+2026-06-01,2026,6,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,432,145.0,0.18,3.0,1.65,0.05
+2026-07-01,2026,7,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,480,145.0,0.18,3.0,1.65,0.05
+2026-08-01,2026,8,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,409,145.0,0.18,3.0,1.65,0.05
+2026-09-01,2026,9,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,406,145.0,0.18,3.0,1.65,0.05
+2026-10-01,2026,10,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,397,145.0,0.18,3.0,1.65,0.05
+2026-11-01,2026,11,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,437,145.0,0.18,3.0,1.65,0.05
+2026-12-01,2026,12,ASUS-MB-B650M,ASUS Prime B650M-A WiFi,Componenti PC - Motherboard,Stazionario,452,145.0,0.18,3.0,1.65,0.05
+2024-01-01,2024,1,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,146,430.0,0.2,4.0,1.65,0.1
+2024-02-01,2024,2,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,139,430.0,0.2,4.0,1.65,0.1
+2024-03-01,2024,3,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,157,430.0,0.2,4.0,1.65,0.1
+2024-04-01,2024,4,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,182,430.0,0.2,4.0,1.65,0.1
+2024-05-01,2024,5,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,187,430.0,0.2,4.0,1.65,0.1
+2024-06-01,2024,6,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,189,430.0,0.2,4.0,1.65,0.1
+2024-07-01,2024,7,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,176,430.0,0.2,4.0,1.65,0.1
+2024-08-01,2024,8,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,193,430.0,0.2,4.0,1.65,0.1
+2024-09-01,2024,9,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,195,430.0,0.2,4.0,1.65,0.1
+2024-10-01,2024,10,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,201,430.0,0.2,4.0,1.65,0.1
+2024-11-01,2024,11,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,238,430.0,0.2,4.0,1.65,0.1
+2024-12-01,2024,12,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,234,430.0,0.2,4.0,1.65,0.1
+2025-01-01,2025,1,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,203,430.0,0.2,4.0,1.65,0.1
+2025-02-01,2025,2,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,198,430.0,0.2,4.0,1.65,0.1
+2025-03-01,2025,3,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,223,430.0,0.2,4.0,1.65,0.1
+2025-04-01,2025,4,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,232,430.0,0.2,4.0,1.65,0.1
+2025-05-01,2025,5,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,207,430.0,0.2,4.0,1.65,0.1
+2025-06-01,2025,6,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,227,430.0,0.2,4.0,1.65,0.1
+2025-07-01,2025,7,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,229,430.0,0.2,4.0,1.65,0.1
+2025-08-01,2025,8,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,231,430.0,0.2,4.0,1.65,0.1
+2025-09-01,2025,9,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,240,430.0,0.2,4.0,1.65,0.1
+2025-10-01,2025,10,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,269,430.0,0.2,4.0,1.65,0.1
+2025-11-01,2025,11,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,271,430.0,0.2,4.0,1.65,0.1
+2025-12-01,2025,12,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,301,430.0,0.2,4.0,1.65,0.1
+2026-01-01,2026,1,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,216,430.0,0.2,4.0,1.65,0.1
+2026-02-01,2026,2,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,239,430.0,0.2,4.0,1.65,0.1
+2026-03-01,2026,3,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,271,430.0,0.2,4.0,1.65,0.1
+2026-04-01,2026,4,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,282,430.0,0.2,4.0,1.65,0.1
+2026-05-01,2026,5,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,288,430.0,0.2,4.0,1.65,0.1
+2026-06-01,2026,6,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,293,430.0,0.2,4.0,1.65,0.1
+2026-07-01,2026,7,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,281,430.0,0.2,4.0,1.65,0.1
+2026-08-01,2026,8,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,284,430.0,0.2,4.0,1.65,0.1
+2026-09-01,2026,9,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,306,430.0,0.2,4.0,1.65,0.1
+2026-10-01,2026,10,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,296,430.0,0.2,4.0,1.65,0.1
+2026-11-01,2026,11,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,321,430.0,0.2,4.0,1.65,0.1
+2026-12-01,2026,12,ASUS-MON-PA279,ASUS ProArt Display PA279CRV,Monitor Professionali - Creator,Trend crescente,328,430.0,0.2,4.0,1.65,0.1
+2024-01-01,2024,1,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,168,890.0,0.24,5.0,1.96,0.25
+2024-02-01,2024,2,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,192,890.0,0.24,5.0,1.96,0.25
+2024-03-01,2024,3,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,202,890.0,0.24,5.0,1.96,0.25
+2024-04-01,2024,4,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,222,890.0,0.24,5.0,1.96,0.25
+2024-05-01,2024,5,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,204,890.0,0.24,5.0,1.96,0.25
+2024-06-01,2024,6,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,229,890.0,0.24,5.0,1.96,0.25
+2024-07-01,2024,7,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,264,890.0,0.24,5.0,1.96,0.25
+2024-08-01,2024,8,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,291,890.0,0.24,5.0,1.96,0.25
+2024-09-01,2024,9,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,321,890.0,0.24,5.0,1.96,0.25
+2024-10-01,2024,10,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,229,890.0,0.24,5.0,1.96,0.25
+2024-11-01,2024,11,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,341,890.0,0.24,5.0,1.96,0.25
+2024-12-01,2024,12,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,358,890.0,0.24,5.0,1.96,0.25
+2025-01-01,2025,1,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,180,890.0,0.24,5.0,1.96,0.25
+2025-02-01,2025,2,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,210,890.0,0.24,5.0,1.96,0.25
+2025-03-01,2025,3,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,206,890.0,0.24,5.0,1.96,0.25
+2025-04-01,2025,4,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,225,890.0,0.24,5.0,1.96,0.25
+2025-05-01,2025,5,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,242,890.0,0.24,5.0,1.96,0.25
+2025-06-01,2025,6,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,254,890.0,0.24,5.0,1.96,0.25
+2025-07-01,2025,7,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,283,890.0,0.24,5.0,1.96,0.25
+2025-08-01,2025,8,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,314,890.0,0.24,5.0,1.96,0.25
+2025-09-01,2025,9,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,320,890.0,0.24,5.0,1.96,0.25
+2025-10-01,2025,10,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,260,890.0,0.24,5.0,1.96,0.25
+2025-11-01,2025,11,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,329,890.0,0.24,5.0,1.96,0.25
+2025-12-01,2025,12,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,352,890.0,0.24,5.0,1.96,0.25
+2026-01-01,2026,1,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,196,890.0,0.24,5.0,1.96,0.25
+2026-02-01,2026,2,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,195,890.0,0.24,5.0,1.96,0.25
+2026-03-01,2026,3,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,243,890.0,0.24,5.0,1.96,0.25
+2026-04-01,2026,4,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,223,890.0,0.24,5.0,1.96,0.25
+2026-05-01,2026,5,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,241,890.0,0.24,5.0,1.96,0.25
+2026-06-01,2026,6,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,291,890.0,0.24,5.0,1.96,0.25
+2026-07-01,2026,7,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,279,890.0,0.24,5.0,1.96,0.25
+2026-08-01,2026,8,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,350,890.0,0.24,5.0,1.96,0.25
+2026-09-01,2026,9,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,326,890.0,0.24,5.0,1.96,0.25
+2026-10-01,2026,10,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,275,890.0,0.24,5.0,1.96,0.25
+2026-11-01,2026,11,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,364,890.0,0.24,5.0,1.96,0.25
+2026-12-01,2026,12,ASUS-NB-FA507,ASUS TUF Gaming A15 (FA507),Notebook Gaming,Stagionale,395,890.0,0.24,5.0,1.96,0.25
+2024-01-01,2024,1,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,155,780.0,0.28,6.0,1.96,0.15
+2024-02-01,2024,2,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,192,780.0,0.28,6.0,1.96,0.15
+2024-03-01,2024,3,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,153,780.0,0.28,6.0,1.96,0.15
+2024-04-01,2024,4,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,130,780.0,0.28,6.0,1.96,0.15
+2024-05-01,2024,5,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,185,780.0,0.28,6.0,1.96,0.15
+2024-06-01,2024,6,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,283,780.0,0.28,6.0,1.96,0.15
+2024-07-01,2024,7,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,200,780.0,0.28,6.0,1.96,0.15
+2024-08-01,2024,8,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,152,780.0,0.28,6.0,1.96,0.15
+2024-09-01,2024,9,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,101,780.0,0.28,6.0,1.96,0.15
+2024-10-01,2024,10,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,96,780.0,0.28,6.0,1.96,0.15
+2024-11-01,2024,11,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,204,780.0,0.28,6.0,1.96,0.15
+2024-12-01,2024,12,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,207,780.0,0.28,6.0,1.96,0.15
+2025-01-01,2025,1,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,139,780.0,0.28,6.0,1.96,0.15
+2025-02-01,2025,2,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,131,780.0,0.28,6.0,1.96,0.15
+2025-03-01,2025,3,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,198,780.0,0.28,6.0,1.96,0.15
+2025-04-01,2025,4,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,105,780.0,0.28,6.0,1.96,0.15
+2025-05-01,2025,5,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,113,780.0,0.28,6.0,1.96,0.15
+2025-06-01,2025,6,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,168,780.0,0.28,6.0,1.96,0.15
+2025-07-01,2025,7,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,131,780.0,0.28,6.0,1.96,0.15
+2025-08-01,2025,8,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,145,780.0,0.28,6.0,1.96,0.15
+2025-09-01,2025,9,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,139,780.0,0.28,6.0,1.96,0.15
+2025-10-01,2025,10,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,273,780.0,0.28,6.0,1.96,0.15
+2025-11-01,2025,11,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,196,780.0,0.28,6.0,1.96,0.15
+2025-12-01,2025,12,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,148,780.0,0.28,6.0,1.96,0.15
+2026-01-01,2026,1,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,168,780.0,0.28,6.0,1.96,0.15
+2026-02-01,2026,2,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,71,780.0,0.28,6.0,1.96,0.15
+2026-03-01,2026,3,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,217,780.0,0.28,6.0,1.96,0.15
+2026-04-01,2026,4,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,115,780.0,0.28,6.0,1.96,0.15
+2026-05-01,2026,5,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,168,780.0,0.28,6.0,1.96,0.15
+2026-06-01,2026,6,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,113,780.0,0.28,6.0,1.96,0.15
+2026-07-01,2026,7,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,133,780.0,0.28,6.0,1.96,0.15
+2026-08-01,2026,8,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,178,780.0,0.28,6.0,1.96,0.15
+2026-09-01,2026,9,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,219,780.0,0.28,6.0,1.96,0.15
+2026-10-01,2026,10,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,146,780.0,0.28,6.0,1.96,0.15
+2026-11-01,2026,11,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,128,780.0,0.28,6.0,1.96,0.15
+2026-12-01,2026,12,ASUS-GPU-ROGRTX,ASUS ROG Strix GeForce RTX,Componenti PC - GPU Enthusiast,Alta variabilità / Casuale,133,780.0,0.28,6.0,1.96,0.15
